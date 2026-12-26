@@ -1,0 +1,257 @@
+body {
+    background-color: #F4F5F4;
+    margin: 0;
+    padding: 15px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: 'Inter';
+}
+
+.main_area {
+    display: flex;
+    gap: 15px;
+    min-height: 95vh;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 240px;
+    flex-shrink: 0;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: #D5DBD7 1px solid;
+    border-radius: 20px;
+}
+
+.badge {
+    background-color: #EBF2EF;
+    color: #3E7363;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 25px 0 auto 0;
+}
+
+.active, .inactive, .btn_new_request {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 44px;
+    padding: 0 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.active {
+    background-color: #EBF2EF;
+    color: #3E7363;
+    font-weight: 600;
+}
+
+.inactive {
+    color: #475569;
+    font-weight: 500;
+}
+
+.btn_new_request {
+    margin-top: 15px;
+    background-color: #3E7363;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.profile_card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background-color: #F9FAF8;
+    border: #D5DBD7 1px solid;
+    border-radius: 14px;
+    text-decoration: none;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #EBF2EF;
+    color: #3E7363;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.profile_name {
+    margin: 0;
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile_role {
+    margin: 0 0 0 auto;
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.content_area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1;
+}
+
+.filters_row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.search_input, .filter_select {
+    height: 44px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: #D5DBD7 1px solid;
+    background-color: #F9FAF8;
+    color: #1E293B;
+    font-family: 'Inter';
+    font-size: 14px;
+    outline: none;
+}
+
+.search_input {
+    flex: 2;
+}
+
+.filter_select {
+    flex: 1;
+    cursor: pointer;
+}
+
+.btn_add {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 44px;
+    padding: 0 22px;
+    border-radius: 12px;
+    background-color: #3E7363;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.table_card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: #D5DBD7 1px solid;
+    border-radius: 18px;
+}
+
+.table_header {
+    display: flex;
+    align-items: center;
+    padding: 14px 20px;
+    background-color: #EBF2EF;
+    color: #3E7363;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+}
+
+.list_area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.table_row {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    background-color: #F9FAF8;
+    border: #D5DBD7 1px solid;
+    border-radius: 14px;
+    color: #1E293B;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.col_inv {
+    margin: 0;
+    width: 15%;
+}
+
+.col_type {
+    margin: 0;
+    width: 30%;
+}
+
+.col_room {
+    margin: 0;
+    width: 15%;
+}
+
+.col_resp {
+    margin: 0;
+    width: 22%;
+}
+
+.col_status {
+    margin: 0;
+    width: 18%;
+    text-align: right;
+}
+
+.row_bold {
+    font-weight: 600;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.tag_working {
+    background-color: #EBF2EF;
+    color: #3E7363;
+}
+
+.tag_repair {
+    background-color: #FEF3C7;
+    color: #B45309;
+}
+
+.tag_written {
+    background-color: #FCE7F3;
+    color: #B91C1C;
+}

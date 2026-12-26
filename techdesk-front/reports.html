@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/reports.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="inactive">Equipment</a>
+                <a href="requests.html" class="inactive">Requests</a>
+                <a href="reports.html" class="active">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <div class="filters_bar">
+                <div class="period_filters">
+                    <button class="filter_btn filter_active" type="button">This week</button>
+                    <button class="filter_btn" type="button">This month</button>
+                    <button class="filter_btn" type="button">Semester</button>
+                </div>
+                <button class="btn_export" type="button">Export Report</button>
+            </div>
+            <div class="panel">
+                <p class="section_title">Requests by Status</p>
+                <div class="status_grid">
+                    <div class="status_item">
+                        <p class="status_label">New</p>
+                        <p class="status_count count_blue">4</p>
+                    </div>
+                    <div class="status_item">
+                        <p class="status_label">Accepted</p>
+                        <p class="status_count count_green">3</p>
+                    </div>
+                    <div class="status_item">
+                        <p class="status_label">In Progress</p>
+                        <p class="status_count count_amber">7</p>
+                    </div>
+                    <div class="status_item">
+                        <p class="status_label">Waiting for Parts</p>
+                        <p class="status_count count_orange">2</p>
+                    </div>
+                    <div class="status_item">
+                        <p class="status_label">Completed</p>
+                        <p class="status_count count_green">24</p>
+                    </div>
+                    <div class="status_item">
+                        <p class="status_label">Rejected</p>
+                        <p class="status_count count_red">1</p>
+                    </div>
+                </div>
+            </div>
+            <div class="panel table_panel">
+                <p class="section_title">Top Problem Rooms & Devices</p>
+                <div class="table_header">
+                    <p class="col_room">Room / Devices</p>
+                    <p class="col_issue">Main Issue</p>
+                    <p class="col_count">Requests</p>
+                </div>
+                <div class="list_area">
+                    <div class="table_row">
+                        <p class="col_room row_bold">Room 305 - PC-204</p>
+                        <p class="col_issue">Power / Network</p>
+                        <p class="col_count">5 requests</p>
+                    </div>
+                    <div class="table_row">
+                        <p class="col_room row_bold">Room 305 - PC-204</p>
+                        <p class="col_issue">Power / Network</p>
+                        <p class="col_count">5 requests</p>
+                    </div>
+                    <div class="table_row">
+                        <p class="col_room row_bold">Room 305 - PC-204</p>
+                        <p class="col_issue">Power / Network</p>
+                        <p class="col_count">5 requests</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/reports.js"></script>
+</body>
+</html>

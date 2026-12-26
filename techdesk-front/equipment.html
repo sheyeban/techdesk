@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipment</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/equipment.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="active">Equipment</a>
+                <a href="requests.html" class="inactive">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <div class="filters_row">
+                <input class="search_input" type="text" placeholder="Search inv. number or room...">
+                <select class="filter_select">
+                    <option value="all">All types</option>
+                    <option value="PC">PC</option>
+                    <option value="Printer">Printer</option>
+                    <option value="Monitor">Monitor</option>
+                </select>
+                <select class="filter_select">
+                    <option value="all">All Statuses</option>
+                    <option value="Working">Working</option>
+                    <option value="In Repair">In Repair</option>
+                    <option value="Written Off">Written Off</option>
+                </select>
+                <a href="equipment_form.html" class="btn_add">Add Equipment</a>
+            </div>
+            <div class="table_card">
+                <div class="table_header">
+                    <p class="col_inv">Inv. Number</p>
+                    <p class="col_type">Type & Model</p>
+                    <p class="col_room">Room</p>
+                    <p class="col_resp">Responsible</p>
+                    <p class="col_status">Status</p>
+                </div>
+                <div class="list_area">
+                    <a href="equipment_details.html" class="table_row">
+                        <p class="col_inv row_bold">INV-0041</p>
+                        <p class="col_type">PC Lenovo ThinkCentre</p>
+                        <p class="col_room">Room 305</p>
+                        <p class="col_resp">Yulya. Y. Y.</p>
+                        <p class="col_status"><span class="tag tag_working">Working</span></p>
+                    </a>
+                    <a href="equipment_details.html" class="table_row">
+                        <p class="col_inv row_bold">INV-0042</p>
+                        <p class="col_type">HP LaserJet Pro</p>
+                        <p class="col_room">Room 102</p>
+                        <p class="col_resp">Fufirka. F. F.</p>
+                        <p class="col_status"><span class="tag tag_repair">In Repair</span></p>
+                    </a>
+                    <a href="equipment_details.html" class="table_row">
+                        <p class="col_inv row_bold">INV-0043</p>
+                        <p class="col_type">Dell OptiPlex</p>
+                        <p class="col_room">Room 201</p>
+                        <p class="col_resp">Pushnyavka P. P.</p>
+                        <p class="col_status"><span class="tag tag_written">Written Off</span></p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/equipment.js"></script>
+</body>
+</html>

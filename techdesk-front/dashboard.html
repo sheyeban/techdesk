@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/dashboard.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="equipment.html" class="inactive">Equipment</a>
+                <a href="requests.html" class="inactive">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <div class="stats_row">
+                <div class="stat_card">
+                    <p class="stat_label">Total Equipment</p>
+                    <p class="stat_value">128</p>
+                    <p class="stat_sub sub_green">119 working</p>
+                </div>
+                <div class="stat_card">
+                    <p class="stat_label">New Requests</p>
+                    <p class="stat_value">4</p>
+                    <p class="stat_sub sub_blue">Needs assignment</p>
+                </div>
+                <div class="stat_card">
+                    <p class="stat_label">In Progress</p>
+                    <p class="stat_value">7</p>
+                    <p class="stat_sub sub_amber">Active repairs</p>
+                </div>
+                <div class="stat_card">
+                    <p class="stat_label">Waiting for Parts</p>
+                    <p class="stat_value">2</p>
+                    <p class="stat_sub sub_orange">Ordered</p>
+                </div>
+            </div>
+            <div class="panels_row">
+                <div class="panel">
+                    <div class="panel_header">
+                        <p class="panel_title">Urgent Requests</p>
+                        <a href="requests.html" class="panel_link">View all</a>
+                    </div>
+                    <div class="list_area">
+                        <div class="list_item">
+                            <p class="item_name">104 · PC-204 (Room 305)</p>
+                            <p class="item_desc">Won't turn on</p>
+                            <span class="tag tag_high">High</span>
+                        </div>
+                        <div class="list_item">
+                            <p class="item_name">104 · PC-204 (Room 305)</p>
+                            <p class="item_desc">Won't turn on</p>
+                            <span class="tag tag_new">New</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="panel_header">
+                        <p class="panel_title">Equipment in Repair</p>
+                        <a href="equipment.html" class="panel_link">Registry</a>
+                    </div>
+                    <div class="list_area">
+                        <div class="list_item">
+                            <p class="item_name">INV-0042 · HP LaserJet Pro</p>
+                            <p class="item_desc">Room 102 · Petrov A.V.</p>
+                            <span class="tag tag_repair">In Repair</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/dashboard.js"></script>
+</body>
+</html>

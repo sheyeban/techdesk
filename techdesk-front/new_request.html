@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Request</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/new_request.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="inactive">Equipment</a>
+                <a href="requests.html" class="inactive">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request_active">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <div class="form_card">
+                <p class="page_title">New Request</p>
+                <div class="form_area">
+                    <p class="field_label">Equipment</p>
+                    <input class="req_input" type="text" placeholder="PC-204">
+                    <p class="field_label">Room</p>
+                    <input class="req_input" type="text" placeholder="Room 305">
+                    <p class="field_label">Issue Type</p>
+                    <input class="req_input" type="text" placeholder="Won't turn on">
+                    <p class="field_label">Priority</p>
+                    <input class="req_input" type="text" placeholder="High, Medium or Low">
+                    <p class="field_label">Description</p>
+                    <input class="req_desc" type="text" placeholder="Describe the issue...">
+                </div>
+                <div class="buttons_row">
+                    <button class="btn_submit" type="button">Submit Request</button>
+                    <a href="requests.html" class="btn_cancel">Cancel</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/new_request.js"></script>
+</body>
+</html>

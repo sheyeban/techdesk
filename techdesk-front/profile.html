@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/profile.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="inactive">Equipment</a>
+                <a href="requests.html" class="inactive">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card profile_active">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <div class="profile_page_card">
+                <div class="user_header">
+                    <div class="avatar_big">YY</div>
+                    <p class="user_fullname">Yulya Yulya</p>
+                    <p class="user_login">@nosleep</p>
+                </div>
+                <div class="form_area">
+                    <p class="field_label">Change Password</p>
+                    <input class="pass_input" type="password" placeholder="New Password">
+                    <input class="pass_input" type="password" placeholder="Confirm Password">
+                </div>
+                <div class="buttons_row">
+                    <button class="btn_save" type="button">Save Password</button>
+                    <button class="btn_logout" type="button">Log Out</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request 104</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/request_details_admin.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="inactive">Equipment</a>
+                <a href="requests.html" class="active">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <a href="requests.html" class="back_link">← Back to Requests</a>
+            <div class="details_card">
+                <div class="details_header">
+                    <p class="page_title">Request 104</p>
+                    <span class="tag tag_high">High</span>
+                </div>
+                <div class="info_list">
+                    <p class="info_row">Equipment: <span class="info_val">PC-204 (INV-0041). Room 305</span></p>
+                    <p class="info_row">Issue Type: <span class="info_val">Won't turn on</span></p>
+                    <p class="info_row">Author & Date: <span class="info_val">Yulya. Y. Y. - 14.12.2026</span></p>
+                    <p class="info_row">Description: <span class="info_val">Doesn't react to power button, outlet checked.</span></p>
+                </div>
+            </div>
+            <div class="admin_card">
+                <p class="section_title">Admin Controls</p>
+                <div class="controls_row">
+                    <div class="control_group">
+                        <p class="field_label">Assign Technician</p>
+                        <select class="control_select">
+                            <option value="Oleg. O. O.">Oleg. O. O.</option>
+                            <option value="Petrov A.V.">Petrov A.V.</option>
+                            <option value="Yulya. Y. Y.">Yulya. Y. Y.</option>
+                        </select>
+                    </div>
+                    <div class="control_group">
+                        <p class="field_label">Status</p>
+                        <select class="control_select">
+                            <option value="New">New</option>
+                            <option value="Accepted">Accepted</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Waiting for Parts">Waiting for Parts</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Rejected">Rejected</option>
+                        </select>
+                    </div>
+                    <button class="btn_save" type="button">Save changes</button>
+                </div>
+            </div>
+            <div class="comments_card">
+                <p class="section_title">Comments & Work Log</p>
+                <div class="comments_list">
+                    <div class="comment_item">
+                        <div class="comment_header">
+                            <p class="comment_author">Yulya. Y. Y. (Author)</p>
+                            <p class="comment_time">10:15</p>
+                        </div>
+                        <p class="comment_text">Checked the power cable, still no response.</p>
+                    </div>
+                    <div class="comment_item">
+                        <div class="comment_header">
+                            <p class="comment_author">Oleg. O. O. (Admin)</p>
+                            <p class="comment_time">11:02</p>
+                        </div>
+                        <p class="comment_text">Accepted the request. Will check power supply unit today.</p>
+                    </div>
+                </div>
+                <div class="comment_form">
+                    <input class="comment_input" type="text" placeholder="Write a comment or work result...">
+                    <button class="btn_send" type="button">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/request_details_admin.js"></script>
+</body>
+</html>

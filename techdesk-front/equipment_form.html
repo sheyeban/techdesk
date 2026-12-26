@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add / Edit Equipment</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/equipment_form.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="active">Equipment</a>
+                <a href="requests.html" class="inactive">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <a href="equipment.html" class="back_link">← Back to Equipment</a>
+            <div class="form_card">
+                <p class="page_title">Add / Edit Equipment</p>
+                <div class="form_area">
+                    <p class="field_label">Inventory Number</p>
+                    <input class="eq_inv" type="text" placeholder="INV-0045">
+                    <p class="field_label">Type</p>
+                    <input class="eq_type" type="text" placeholder="PC">
+                    <p class="field_label">Model</p>
+                    <input class="eq_model" type="text" placeholder="Lenovo ThinkCentre M70">
+                    <p class="field_label">Room</p>
+                    <input class="eq_room" type="text" placeholder="Room 305">
+                    <p class="field_label">Responsible Person</p>
+                    <input class="eq_resp" type="text" placeholder="Oleg. O. O.">
+                    <p class="field_label">Status</p>
+                    <select class="eq_status">
+                        <option value="Working">Working</option>
+                        <option value="In Repair">In Repair</option>
+                        <option value="Written Off">Written Off</option>
+                    </select>
+                </div>
+                <div class="buttons_row">
+                    <button class="btn_save" type="button">Save</button>
+                    <a href="equipment.html" class="btn_cancel">Cancel</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/equipment_form.js"></script>
+</body>
+</html>

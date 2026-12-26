@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requests</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./src/css/requests.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <div class="badge">TechDesk</div>
+            <div class="menu">
+                <a href="dashboard.html" class="inactive">Dashboard</a>
+                <a href="equipment.html" class="inactive">Equipment</a>
+                <a href="requests.html" class="active">Requests</a>
+                <a href="reports.html" class="inactive">Reports</a>
+                <a href="new_request.html" class="btn_new_request">New Request</a>
+            </div>
+            <a href="profile.html" class="profile_card">
+                <div class="avatar">YY</div>
+                <p class="profile_name">Yulya Yulya</p>
+                <p class="profile_role">Admin</p>
+            </a>
+        </div>
+        <div class="content_area">
+            <div class="filters_bar">
+                <div class="status_filters">
+                    <button class="filter_btn filter_active" type="button">All</button>
+                    <button class="filter_btn" type="button">New</button>
+                    <button class="filter_btn" type="button">Accepted</button>
+                    <button class="filter_btn" type="button">In Progress</button>
+                    <button class="filter_btn" type="button">Waiting for Parts</button>
+                    <button class="filter_btn" type="button">Completed</button>
+                    <button class="filter_btn" type="button">Rejected</button>
+                </div>
+                <select class="priority_select">
+                    <option value="all">All Priorities</option>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+            <div class="table_card">
+                <div class="table_header">
+                    <p class="col_id">ID</p>
+                    <p class="col_equip">Equipment & Room</p>
+                    <p class="col_issue">Issue Type</p>
+                    <p class="col_priority">Priority</p>
+                    <p class="col_author">Author</p>
+                    <p class="col_assignee">Assignee</p>
+                    <p class="col_status">Status</p>
+                </div>
+                <div class="list_area">
+                    <a href="request_details_admin.html" class="table_row">
+                        <p class="col_id row_bold">104</p>
+                        <p class="col_equip">PC-204 Room 305</p>
+                        <p class="col_issue">Won't turn on</p>
+                        <p class="col_priority"><span class="tag tag_high">High</span></p>
+                        <p class="col_author">Yulya. Y. Y.</p>
+                        <p class="col_assignee">Oleg. O. O.</p>
+                        <p class="col_status"><span class="tag tag_new">New</span></p>
+                    </a>
+                    <a href="request_details_admin.html" class="table_row">
+                        <p class="col_id row_bold">105</p>
+                        <p class="col_equip">PC-205 Room 605</p>
+                        <p class="col_issue">Won't turn on</p>
+                        <p class="col_priority"><span class="tag tag_medium">Medium</span></p>
+                        <p class="col_author">Fufirka. F. F.</p>
+                        <p class="col_assignee">Oleg. O. O.</p>
+                        <p class="col_status"><span class="tag tag_progress">In Progress</span></p>
+                    </a>
+                    <a href="request_details_admin.html" class="table_row">
+                        <p class="col_id row_bold">106</p>
+                        <p class="col_equip">PC-209 Room 105</p>
+                        <p class="col_issue">Won't turn on</p>
+                        <p class="col_priority"><span class="tag tag_low">Low</span></p>
+                        <p class="col_author">Pushnyavka P. P.</p>
+                        <p class="col_assignee">Oleg. O. O.</p>
+                        <p class="col_status"><span class="tag tag_waiting">Waiting</span></p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/js/requests.js"></script>
+</body>
+</html>
